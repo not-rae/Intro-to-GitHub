@@ -1,0 +1,7 @@
+Title: **"My First Markdown File"**
+
+Author: **Jullene Rae S. Arsenal**
+
+Date: **September 16, 2025**
+
+GitHub Accnt: **https://github.com/not-rae/Intro-to-GitHub.git**
